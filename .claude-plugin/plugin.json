@@ -1,11 +1,22 @@
 {
-  "name": "in-store",
+  "name": "in-store-storekeeper",
   "displayName": "IN-STORE",
   "version": "1.0.0",
   "description": "Run your IN-STORE marketing cabinet from a conversation: review and approve posts, write and edit them, manage ideas, carousels and stories, read analytics, reports and competitors, and open support tickets. Every change is previewed first and made only after your yes.",
-  "author": { "name": "IN-STORE Design Inc.", "url": "https://in-store.ca" },
+  "author": {
+    "name": "IN-STORE Design Inc.",
+    "url": "https://in-store.ca"
+  },
   "homepage": "https://in-store.ca/help/ai-assistants",
   "repository": "https://github.com/OleksandrMakarovInStore/in-store-claude-plugin",
   "license": "MIT",
-  "keywords": ["marketing", "social media", "content", "analytics", "in-store", "storekeeper"]
+  "keywords": [
+    "marketing",
+    "social media",
+    "content",
+    "analytics",
+    "in-store",
+    "storekeeper"
+  ],
+  "privacyPolicyUrl": "https://in-store.ca/privacy-policy"
 }
