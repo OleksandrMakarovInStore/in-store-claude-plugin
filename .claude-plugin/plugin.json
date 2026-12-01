@@ -18,5 +18,8 @@
     "in-store",
     "storekeeper"
   ],
-  "privacyPolicyUrl": "https://in-store.ca/privacy-policy"
+  "privacyPolicyUrl": "https://in-store.ca/privacy-policy",
+  "supportUrl": "https://in-store.ca/contacts",
+  "documentationUrl": "https://in-store.ca/help/ai-assistants",
+  "termsOfServiceUrl": "https://in-store.ca/service-agreement"
 }
