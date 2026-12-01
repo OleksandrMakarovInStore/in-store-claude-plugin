@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "in-store": {
+      "type": "http",
+      "url": "https://in-store.ca/api/mcp"
+    }
+  }
+}
